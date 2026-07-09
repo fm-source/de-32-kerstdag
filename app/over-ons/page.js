@@ -85,7 +85,7 @@ export default function OverOnsPage() {
           <div>
             <p className="eyebrow-light">Visie — binnen 3 tot 5 jaar</p>
             <ul className="mt-4 space-y-3 text-cream/85 text-lg">
-              <li>— Landelijke dekking (alle grote steden en regio's)</li>
+              <li>— Landelijke dekking (alle grote steden en regio&apos;s)</li>
               <li>— Deelname van honderden horecaondernemers</li>
               <li>— Structurele samenwerking met maatschappelijke organisaties</li>
               <li>— Een herkenbaar en gerespecteerd nationaal initiatief</li>
