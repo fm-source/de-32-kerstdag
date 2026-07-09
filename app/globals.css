@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #F7F4EF;
+  color: #1A1A18;
+}
+
+::selection {
+  background-color: #C6A46C;
+  color: #0F2A24;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Focus visibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #C6A46C;
+  outline-offset: 3px;
+}
+
+/* Reusable primitives */
+.eyebrow {
+  @apply text-xs sm:text-sm uppercase tracking-widest2 text-gold-dark font-medium;
+}
+
+.eyebrow-light {
+  @apply text-xs sm:text-sm uppercase tracking-widest2 text-gold font-medium;
+}
+
+.section {
+  @apply py-20 sm:py-28 px-6;
+}
+
+.section-inner {
+  @apply max-w-content mx-auto;
+}
+
+.hairline {
+  @apply border-t border-gold/30;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm tracking-wide uppercase font-medium transition-colors duration-200 rounded-none;
+}
+
+.btn-gold {
+  @apply btn bg-gold text-forest hover:bg-gold-light;
+}
+
+.btn-outline-light {
+  @apply btn border border-cream/50 text-cream hover:border-gold hover:text-gold;
+}
+
+.btn-outline-dark {
+  @apply btn border border-forest/40 text-forest hover:border-gold-dark hover:text-gold-dark;
+}
+
+.btn-ghost {
+  @apply btn text-forest underline underline-offset-4 decoration-gold decoration-2 hover:text-gold-dark;
+}
+
+/* Table-setting motif: a thin gold ring, used sparingly as the page's signature mark */
+.ring-motif {
+  border: 1px solid #C6A46C;
+  border-radius: 9999px;
+}
+
+input,
+textarea,
+select {
+  background-color: #F7F4EF;
+}
