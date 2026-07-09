@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 
@@ -24,12 +25,15 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-40 bg-forest/95 backdrop-blur supports-[backdrop-filter]:bg-forest/90 border-b border-gold/20">
       <div className="max-w-content mx-auto px-6 h-20 flex items-center justify-between">
-        <Link
-          href="/"
-          className="font-serif text-cream text-xl sm:text-2xl tracking-tight"
-          onClick={() => setOpen(false)}
-        >
-          De 3<span className="text-gold align-super text-xs sm:text-sm">e</span> Kerstdag
+        <Link href="/" className="shrink-0" onClick={() => setOpen(false)}>
+          <Image
+            src="/images/logo.png"
+            alt="De 3e Kerstdag"
+            width={170}
+            height={44}
+            className="h-9 sm:h-10 w-auto"
+            priority
+          />
         </Link>
 
         <nav className="hidden lg:flex items-center gap-8">

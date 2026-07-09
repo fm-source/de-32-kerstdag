@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 const COLUMNS = [
   {
@@ -32,9 +33,13 @@ export default function Footer() {
       <div className="max-w-content mx-auto px-6 py-16">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
           <div>
-            <p className="font-serif text-2xl">
-              De 3<span className="text-gold align-super text-xs">e</span> Kerstdag
-            </p>
+            <Image
+              src="/images/logo.png"
+              alt="De 3e Kerstdag"
+              width={170}
+              height={44}
+              className="h-9 w-auto"
+            />
             <p className="mt-4 text-cream/70 text-sm leading-relaxed max-w-xs">
               Omdat niemand alleen hoort te zijn. Een landelijke hospitality-beweging,
               georganiseerd door en voor de horeca.

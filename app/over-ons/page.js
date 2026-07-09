@@ -1,4 +1,5 @@
 import PageHero from "@/components/PageHero";
+import Image from "next/image";
 
 export const metadata = {
   title: "Over ons",
@@ -46,6 +47,15 @@ export default function OverOnsPage() {
             <h2 className="mt-4 font-serif text-3xl sm:text-4xl text-forest leading-tight">
               Hotel Haarhuis, Arnhem
             </h2>
+            <div className="relative w-full aspect-[4/5] mt-8 overflow-hidden">
+              <Image
+                src="/images/over-ons.jpg"
+                alt="Het ontstaan van De 3e Kerstdag bij Hotel Haarhuis"
+                fill
+                sizes="(min-width: 1024px) 40vw, 100vw"
+                className="object-cover"
+              />
+            </div>
           </div>
           <div className="space-y-5 text-ink/80 text-lg leading-relaxed">
             <p>

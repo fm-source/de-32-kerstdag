@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Wallet, Armchair, TrendingDown, HandHeart, UtensilsCrossed, ShieldCheck } from "lucide-react";
 
 const REASONS = [
@@ -58,6 +59,14 @@ export default function HomePage() {
     <>
       {/* HERO */}
       <section className="relative bg-forest text-cream overflow-hidden">
+        <Image
+          src="/images/hero.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover opacity-35"
+        />
         <div
           aria-hidden
           className="absolute -top-40 left-1/2 -translate-x-1/2 w-[900px] h-[900px] rounded-full"
@@ -145,7 +154,17 @@ export default function HomePage() {
               beleving als iedere andere gast.
             </p>
           </div>
-          <ul className="space-y-5">
+          <div>
+            <div className="relative w-full aspect-[4/3] mb-8 overflow-hidden">
+              <Image
+                src="/images/wat-we-doen.jpg"
+                alt="Een gedekte tafel tijdens De 3e Kerstdag"
+                fill
+                sizes="(min-width: 1024px) 50vw, 100vw"
+                className="object-cover"
+              />
+            </div>
+            <ul className="space-y-5">
             {[
               { icon: UtensilsCrossed, text: "Volledig verzorgd diner — eten én drinken, geen budgetversie." },
               { icon: HandHeart, text: "Gastselectie via erkende organisaties zoals de Voedselbank." },
@@ -156,7 +175,8 @@ export default function HomePage() {
                 <p className="text-cream/85">{text}</p>
               </li>
             ))}
-          </ul>
+            </ul>
+          </div>
         </div>
       </section>
 
